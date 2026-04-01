@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset='utf-8'>
+        <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+        <title>Icecream Revenue Prediction</title>
+        <meta name='viewport' content='width=device-width, initial-scale=1'>
+        <link rel='stylesheet' type='text/css' media='screen' href="{{ url_for('static', filename='css/main.css') }}">
+        <script src='main.js'></script>
+    </head>
+
+<body>
+    <div class="container">
+        <div class="form">
+            <div class="girumdom">
+                <h1>Ice Cream <span>Revenue</span>
+                    <br> <span>Predictor</span> </h1>
+                <p class="caption">"Welcome to our Ice Cream Revenue Predictor! Enter the current temperature below 
+                    to see the estimated revenue for today. Let's scoop up some sweet forecasts!🍨🍨"</p>
+            </div>
+
+            <div class="formMain">
+            <form action="{{url_for('predict')}}" method="POST">
+                <span class="temperature-text">Temperature:</span> 
+                <input type="text" name='Temperature' placeholder="Enter temperature" required><br>
+                <input type="submit" value="predict" class="submit">
+            </formMain>
+        </form>
+            <p class="revenue-text">Revenue is:<br> <span class="data">₱{{data}}</span></p>
+        </div>
+    </div>
+</body>
+
+
+
+
+</html>
